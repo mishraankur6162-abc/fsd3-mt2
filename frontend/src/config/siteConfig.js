@@ -3,6 +3,6 @@
 export const SITE_CONFIG = {
   portalName: 'Campus Lost & Found',
   institutionLabel: 'University Student Services',
-  studentName: '[YOUR NAME]',
-  rollNumber: '[YOUR ROLL NUMBER]',
+  studentName: 'Ankur Mishra',
+  rollNumber: '2500320100204',
 };
