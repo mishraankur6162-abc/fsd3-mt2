@@ -2,6 +2,11 @@
 
 A full-stack MERN application for reporting, browsing, searching, editing, and tracking lost and found items on campus.
 
+## Live Demo
+
+- **Frontend:** https://campus-lost-found-portal-lq9q.onrender.com
+- **Backend API:** https://campus-lost-found-api-flj7.onrender.com
+
 ## Features
 
 - **Live Dashboard (`/`)**: Real-time statistics (`totalReports`, `lostItems`, `foundItems`, `openReports`, `returnedItems`) computed directly from MongoDB. `Claimed` items are tracked separately so they never inflate `returnedItems`.
